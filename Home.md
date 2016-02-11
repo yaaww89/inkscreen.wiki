@@ -7,3 +7,4 @@ Hardware|Device name
 Microcontroller (MCU)  | Nucleo F401RE
 E-ink display | ???
 
+
